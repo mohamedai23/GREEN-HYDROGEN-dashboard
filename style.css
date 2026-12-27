@@ -34,10 +34,17 @@
   .dot { width: 9px; height: 9px; border-radius: 50%; background: #4b5563; }
   .dot.ok { background: #34d399; box-shadow: 0 0 10px #34d399; }
   .dot.err { background: #f87171; box-shadow: 0 0 10px #f87171; }
-  <footer>
-    <p>Copyright &copy; 2027 Mohamed Ali</p>
-    <a class="mail" href="mailto:mohamed.em9ai@gmail.com">mohamed.em9ai@gmail.com</a>
-  </footer>
+ footer {
+  margin-top: 34px;
+  text-align: center;
+  font-size: 13px;
+  color: #6b7c96;
+}
+
+footer .mail {
+  color: #7dd3a0;
+  text-decoration: none;
+}
 footer .sup {
   color: #7b8fa9;
   margin-bottom: 6px;
