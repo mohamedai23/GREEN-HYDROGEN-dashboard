@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Hydrogen Monitor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>GREEN HYDROGEN MONITOR</h1>
+<div class="sub">Live readings from the ESP32</div>
+
+<div class="grid">
+  <div class="card">
+    <div class="label">Flow</div>
+    <div class="value" id="flow">--</div>
+    <div class="unit">L/min</div>
+  </div>
+  <div class="card">
+    <div class="label">Hydrogen</div>
+    <div class="value" id="hydrogen">--</div>
+    <div class="unit">ppm</div>
+  </div>
+</div>
+
+<div class="status">
+  <span class="dot" id="dot"></span>
+  <span id="statusText">Connecting...</span>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
