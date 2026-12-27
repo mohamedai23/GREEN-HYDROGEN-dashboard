@@ -2,6 +2,7 @@ const DB_URL = "https://green-hydrogen-97d8e-default-rtdb.europe-west1.firebased
 
 const flowEl = document.getElementById("flow");
 const hydrogenEl = document.getElementById("hydrogen");
+const currentEl = document.getElementById("current");
 const dot = document.getElementById("dot");
 const statusText = document.getElementById("statusText");
 
@@ -23,6 +24,7 @@ async function refresh() {
 
     flowEl.textContent = data.flow !== undefined ? Number(data.flow).toFixed(2) : "--";
     hydrogenEl.textContent = data.hydrogen !== undefined ? Number(data.hydrogen).toFixed(1) : "--";
+    currentEl.textContent = data.current !== undefined ? Number(data.current).toFixed(2) : "--";
 
     setStatus("ok", "Live - updated " + new Date().toLocaleTimeString());
   } catch (e) {
